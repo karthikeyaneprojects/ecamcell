@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Attendance Monitoring System</title>
+    <link rel="stylesheet" href="assets/styles/common.css">
+    <style>
+        /* Landing Page Specific Styles */
+        .hero-section {
+            position: relative;
+            min-height: 400px;
+            background: linear-gradient(rgba(26, 35, 126, 0.7), rgba(26, 35, 126, 0.7)),
+                        url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><rect fill="%23E0E0E0" width="1200" height="600"/><path d="M0,300 Q300,200 600,300 T1200,300" stroke="%23BDBDBD" stroke-width="2" fill="none"/></svg>') center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--white);
+            padding: 60px 20px;
+        }
+
+        .hero-title {
+            font-size: 48px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .login-section {
+            background-color: var(--white);
+            padding: 60px 20px;
+        }
+
+        .login-container {
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .login-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .login-btn {
+            padding: 18px 40px;
+            font-size: 18px;
+            border-radius: 8px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 32px;
+                letter-spacing: 2px;
+            }
+
+            .login-section {
+                padding: 40px 20px;
+            }
+
+            .login-btn {
+                padding: 15px 30px;
+                font-size: 16px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-title {
+                font-size: 24px;
+                letter-spacing: 1px;
+            }
+
+            .hero-section {
+                min-height: 300px;
+                padding: 40px 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Top Header -->
+    <div class="top-header">
+        Have any question? +91 63812 01292, 0422-2987003-04 office@skacas.ac.in
+    </div>
+
+    <!-- Main Header -->
+    <header class="main-header">
+        <div class="logo-section">
+            <div class="logo">ENTER TO EMPOWER</div>
+            <div class="institution-name">
+                <h1>SRI KRISHNA ADITHYA</h1>
+                <p>COLLEGE OF ARTS AND SCIENCE</p>
+            </div>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#about">ABOUT US</a></li>
+                <li><a href="#admission">ADMISSION</a></li>
+                <li><a href="#academics">ACADEMICS</a></li>
+                <li><a href="#departments">DEPARTMENTS</a></li>
+                <li><a href="#research">RESEARCH</a></li>
+                <li><a href="#examcell">EXAM CELL</a></li>
+                <li><a href="#infrastructure">INFRASTRUCTURE</a></li>
+                <li><a href="#placement">PLACEMENT</a></li>
+                <li><a href="#contact">CONTACT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div>
+            <h1 class="hero-title">Examination Attendance System</h1>
+        </div>
+    </section>
+
+    <!-- Login Section -->
+    <section class="login-section">
+        <div class="login-container">
+            <h2 style="text-align: center; color: var(--dark-blue); margin-bottom: 10px;">Select Your Role</h2>
+            <p style="text-align: center; color: var(--text-light); margin-bottom: 30px;">
+                Choose your login option to access the system
+            </p>
+            <div class="login-buttons">
+                <a href="teacher/teacher.html" class="btn btn-primary login-btn">Teachers Login</a>
+                <a href="admin/admin.html" class="btn btn-primary login-btn">Admin Login</a>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
+
